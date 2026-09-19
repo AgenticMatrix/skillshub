@@ -1,5 +1,11 @@
 ---
 name: skill-creator
+title: 技能创建器
+title_en: Skill Creator
+tags:
+  - 技能
+  - 创建
+  - 指南
 description: Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends CodeBuddy's capabilities with specialized knowledge, workflows, or tool integrations.
 license: Complete terms in LICENSE.txt
 allowed-tools:

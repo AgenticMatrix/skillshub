@@ -1,5 +1,12 @@
 ---
 name: research-papers
+title: 论文研究
+title_en: Research Papers
+tags:
+  - 论文
+  - 研究
+  - 文献
+  - 学术
 description: >
   Research, filter, compare, and synthesize scientific papers across arXiv, OpenAlex,
   ACM Digital Library, DBLP, Semantic Scholar, PubMed, SSRN, and publisher landing pages.

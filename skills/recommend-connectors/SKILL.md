@@ -1,5 +1,11 @@
 ---
 name: recommend-connectors
+title: 连接器推荐
+title_en: Connector Recommender
+tags:
+  - 推荐
+  - 连接器
+  - 集成
 description: |
   当用户任务需要外部 App、服务、API、MCP、授权或第三方数据，而当前没有已连接工具覆盖时，搜索并用内联卡片推荐真实 Connector。
 allowed-tools: search_plugins suggest_plugin_install

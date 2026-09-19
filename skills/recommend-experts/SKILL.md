@@ -1,5 +1,11 @@
 ---
 name: recommend-experts
+title: 专家推荐
+title_en: Expert Recommender
+tags:
+  - 推荐
+  - 专家
+  - 协作
 description: |
   当任务需要专业判断、深度研究、专业角色或多角色协作，且当前会话尚未选择 Expert 时，搜索并用内联卡片推荐真实专家或专家团。
 allowed-tools: search_plugins suggest_plugin_install

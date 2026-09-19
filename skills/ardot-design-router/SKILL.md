@@ -1,5 +1,11 @@
 ---
 name: ardot-design-router
+title: 设计任务路由
+title_en: Design Router
+tags:
+  - 设计
+  - 路由
+  - 意图识别
 description: "Dispatcher for WorkBuddy's Ardot design assistant. Use this when a design task is in Craft/design mode but the specific deliverable type is not yet determined from UI signals. It classifies intent (UI screen / slides / poster / design-to-code) and tells you which domain Ardot skill to load, then defers to that skill plus ardot-design-core. Carries the always-on hard rules for canvas design. Not for PowerPoint .pptx file output (pptx skill)."
 allowed-tools: 
 disable-model-invocation: true
