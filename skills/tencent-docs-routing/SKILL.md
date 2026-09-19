@@ -2,11 +2,12 @@
 name: tencent-docs-routing
 title: 本地文档路由
 title_en: Office Docs Routing
+category: 办公与生产力
+category_en: Office & Productivity
 tags:
-  - 文档
-  - 路由
+  - Word
   - Office
-  - 本地
+  - 文件管理
 description: Load this Skill before handling local Office/WPS files such as doc/docx/dot/wps/wpt, xls/xlsx/xlt/csv/tsv, or ppt/pptx/pps/pot, and before creating a new local document, spreadsheet, or presentation. Load first whenever the user uploads, mentions, previews, edits, or asks to create such a local file, to decide whether to use the local office editing Skill, the local spreadsheet agent, or the PPT generation Skill. Text-based outputs such as speech scripts, talking points, copywriting, summaries, reports, or meeting minutes should default to local DOCX unless the user explicitly specifies another local format such as markdown or plain text. Other file types are out of scope.
 author: Tencent Docs
 version: "0.1.1"

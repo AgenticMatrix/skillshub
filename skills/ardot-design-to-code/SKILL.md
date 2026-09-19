@@ -2,11 +2,12 @@
 name: ardot-design-to-code
 title: 设计稿转代码
 title_en: Design to Code
+category: 设计与创意
+category_en: Design & Creative
 tags:
-  - 设计
-  - 前端
-  - 代码生成
-  - Tailwind
+  - UI/UX
+  - 原型
+  - 设计评审
 description: "Use this skill for Ardot canvas tasks that convert a design into frontend code, or extract a design system / style guide from a website. Covers: design-to-code, design → HTML/CSS/JS, export as webpage, pixel-perfect reproduction, generate an Application from a design, slide transitions, responsive scaling; and website → design-guide / design-token extraction. Trigger phrases: convert design to code, design to HTML, export as webpage, pixel-perfect reproduction, design to App, generate Application, create design system from website, extract design tokens, 设计稿转代码, 转为前端代码, 生成HTML, 导出为网页, 一比一还原, 复刻设计稿, 设计稿出码, 设计稿转应用, 转应用, 网站风格转设计稿, 提取设计风格, 生成设计指南, 提取设计 token. Pairs with ardot-design-core (injected alongside)."
 allowed-tools: 
 disable-model-invocation: true

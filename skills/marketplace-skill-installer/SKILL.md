@@ -2,10 +2,11 @@
 name: marketplace-skill-installer
 title: 技能市场安装
 title_en: Skill Installer
+category: 自动化、Agent 与工具调用
+category_en: Automation & Agent Tools
 tags:
-  - 技能
-  - 安装
-  - 市场
+  - 工具调用
+  - 任务编排
 description: |
   在 WorkBuddy 对话中通过一句话从推荐市场（BuiltinMarket）搜索并安装 Skill。
   触发词：安装 skill、安装技能、install skill、添加技能、装个 X 技能、帮我安装 X、find skill、install marketplace skill、search skill。

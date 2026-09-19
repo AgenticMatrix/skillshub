@@ -2,11 +2,13 @@
 name: tencent-local-office-edit
 title: 本地 Office 编辑
 title_en: Local Office Editor
+category: 办公与生产力
+category_en: Office & Productivity
 tags:
-  - Office
-  - 编辑
-  - 本地
-  - WPS
+  - Word
+  - Excel
+  - PPT
+  - 文档
 description: 通过本地 editor_sdk 实时读写本机磁盘上的 Office/WPS 类型文件——文件打开后用户在编辑器中实时可见，编辑所见即所得，保存用 save_file 即可、不要主动 close_file。适用于本地 doc/docx/dot/wps/wpt、xls/xlsx/xlt/csv/tsv、ppt/pptx/pps/pot 等文件的打开、编辑、保存与新建；含宏格式可打开但宏不执行，et/ett/dps/dpt 不支持。按 doc/sheet/slide 三类调用对应工具，调用任一编辑工具前先用 edsdk.py schema 查它单个的参数、不要凭摘要猜参数。所有操作经本目录 edsdk.py（python3 edsdk.py list/schema/call）封装，端点自动发现、上层无需关心底层细节。触发词：本地文档、本机 docx/xlsx/pptx/wps、Office/WPS 文件、editor_sdk、edsdk.py、本地编辑、实时编辑。
 author: Tencent Docs
 version: "0.0.1"

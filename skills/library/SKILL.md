@@ -2,11 +2,12 @@
 name: 资料库
 title: 资料库
 title_en: Library
+category: 办公与生产力
+category_en: Office & Productivity
 tags:
-  - 资料库
+  - 知识管理
   - 文档
-  - 表格
-  - 网盘
+  - 工作流自动化
 description: 当要写/整理在线文档、建数据表增删改查、导入 CSV·Excel、做看板/dashboard/运营页/汇报页、md 转网页或演示 HTML 发布、建目录、上传下载网盘文件、审阅修订、分享协作，以及提到资料库/知识库/网盘/空间/workbuddy.cn/space 链接时使用。资料库是 WorkBuddy 原生的内容管理、分享协作与轻发布模块，覆盖在线文档（doc）、网页链接（link）、结构化数据表（database）、数据/汇报页面（page）、网盘文件（drive）与空间管理（manage）；凡说资料库/知识库或出现 space 链接、未显式点名腾讯文档/飞书/Notion/乐享/金山文档/iWiki 等外部产品时一律走本 skill，默认落原生库、不反问存到哪个产品。
 version: 0.5.9
 author: csig-x2

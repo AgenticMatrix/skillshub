@@ -2,10 +2,11 @@
 name: skill-creator
 title: 技能创建器
 title_en: Skill Creator
+category: 自动化、Agent 与工具调用
+category_en: Automation & Agent Tools
 tags:
-  - 技能
-  - 创建
-  - 指南
+  - 工具调用
+  - 技术文档
 description: Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends CodeBuddy's capabilities with specialized knowledge, workflows, or tool integrations.
 license: Complete terms in LICENSE.txt
 allowed-tools:

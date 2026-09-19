@@ -2,11 +2,12 @@
 name: ardot-design-core
 title: 画布设计核心
 title_en: Ardot Design Core
+category: 设计与创意
+category_en: Design & Creative
 tags:
-  - 设计
-  - 画布
+  - UI/UX
   - 设计系统
-  - 工作流
+  - 原型
 description: "Foundational workflow and hard rules shared by ALL Ardot canvas design tasks (UI screens, slides, posters, design systems, design-to-code). This skill carries the canvas schema, editing principles, the standard step-by-step workflow, visual style guide, and composite effects. It is injected automatically alongside a domain-specific Ardot skill (ardot-ui-design / ardot-slides / ardot-poster / ardot-design-to-code). It does NOT cover any single deliverable type on its own — always pair it with the matching domain skill. Not for PowerPoint .pptx file output (that is the pptx skill)."
 allowed-tools: 
 disable-model-invocation: true
