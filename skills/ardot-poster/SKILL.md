@@ -4,10 +4,7 @@ title: 海报设计
 title_en: Poster Design
 category: 设计与创意
 category_en: Design & Creative
-tags:
-  - 平面设计
-  - 品牌
-  - 插画
+subcategory: 平面设计
 description: "Use this skill for Ardot canvas design tasks whose deliverable is a visual poster — posters, flyers, billboards, banners, event posters, promotional single-page graphics, e-commerce banners, brand visuals, logos, icons & illustrations rendered on the Ardot canvas. Trigger phrases: design a poster, create a banner, make a flyer, event poster, product launch poster, e-commerce banner, 设计海报, 海报设计, 宣传单, 横幅, banner, 封面, 双十一Banner, 活动海报, 图标设计, 品牌设计, 插画, Logo 设计, VI 设计, 视觉识别系统. Pairs with ardot-design-core (injected alongside). NOT for full UI screens (ardot-ui-design), slides (ardot-slides), or PowerPoint .pptx files (pptx skill)."
 allowed-tools: 
 disable-model-invocation: true

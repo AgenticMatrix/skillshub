@@ -4,10 +4,7 @@ title: 连接器推荐
 title_en: Connector Recommender
 category: 自动化、Agent 与工具调用
 category_en: Automation & Agent Tools
-tags:
-  - API 集成
-  - API 调用
-  - 工具调用
+subcategory: API 调用
 description: |
   当用户任务需要外部 App、服务、API、MCP、授权或第三方数据，而当前没有已连接工具覆盖时，搜索并用内联卡片推荐真实 Connector。
 allowed-tools: search_plugins suggest_plugin_install

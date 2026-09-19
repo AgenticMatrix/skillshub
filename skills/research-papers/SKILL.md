@@ -4,10 +4,7 @@ title: 论文研究
 title_en: Research Papers
 category: 科研与学术
 category_en: Research & Academia
-tags:
-  - 文献检索
-  - 文献综述
-  - 论文摘要
+subcategory: 文献检索
 description: >
   Research, filter, compare, and synthesize scientific papers across arXiv, OpenAlex,
   ACM Digital Library, DBLP, Semantic Scholar, PubMed, SSRN, and publisher landing pages.

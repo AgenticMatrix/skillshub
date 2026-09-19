@@ -4,10 +4,7 @@ title: 云工作室部署
 title_en: CloudStudio Deploy
 category: 软件研发与 IT
 category_en: Software & IT
-tags:
-  - DevOps
-  - CI/CD
-  - 部署
+subcategory: DevOps
 description: Deploy static sites to CloudStudio sandbox workspaces or take published sites offline. This skill should be used when users want to deploy a local build directory (e.g. dist/, build/, out/) to a CloudStudio workspace, preview or publish a static site with a shareable URL, or unpublish an existing deployment.
 license: Internal
 allowed-tools:

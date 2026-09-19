@@ -4,10 +4,7 @@ title: 桌面应用打包
 title_en: DMG Packaging
 category: 软件研发与 IT
 category_en: Software & IT
-tags:
-  - DevOps
-  - CI/CD
-  - 打包
+subcategory: DevOps
 description: >
   Package the Coderix Electron desktop app into a macOS .dmg installer. Use when
   the user wants to build/release Coderix as a distributable DMG (unsigned universal

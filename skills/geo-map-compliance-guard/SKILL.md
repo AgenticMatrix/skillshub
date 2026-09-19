@@ -4,10 +4,7 @@ title: 地图合规守护
 title_en: Geo Map Compliance
 category: 法律、合规与安全
 category_en: Legal, Compliance & Security
-tags:
-  - 合规检查
-  - 隐私
-  - 安全审计
+subcategory: 合规检查
 description: >
   ALWAYS TRIGGER map compliance skill for any map generation, visualization, routing, or location service request to enforce strict China map data compliance rules, including approved data-source whitelist, key safety controls, territorial integrity requirements, privacy protection, and Tencent Maps GL JS scenario-based integration guidelines.
 ---

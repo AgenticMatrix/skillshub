@@ -1,0 +1,107 @@
+[
+  {
+    "name": "软件研发与 IT",
+    "name_en": "Software & IT",
+    "subcategories": ["代码生成", "代码审查", "调试", "测试", "重构", "架构设计", "API 集成", "DevOps", "CI/CD", "数据库", "前端", "后端", "移动端", "安全审计", "技术文档"]
+  },
+  {
+    "name": "数据、AI 与算法",
+    "name_en": "Data, AI & Algorithms",
+    "subcategories": ["数据分析", "SQL", "数据可视化", "BI", "ETL", "数据清洗", "特征工程", "模型训练", "模型评估", "MLOps", "A/B 测试", "统计建模", "爬虫", "知识图谱"]
+  },
+  {
+    "name": "科研与学术",
+    "name_en": "Research & Academia",
+    "subcategories": ["文献检索", "论文摘要", "引用管理", "文献综述", "实验设计", "学术写作", "同行评审", "专利检索", "基金申请", "数据分析"]
+  },
+  {
+    "name": "写作与内容创作",
+    "name_en": "Writing & Content",
+    "subcategories": ["博客", "文案", "新闻稿", "剧本", "小说", "诗歌", "邮件", "报告", "摘要", "润色", "校对", "改写", "标题", "SEO 内容", "社交媒体帖"]
+  },
+  {
+    "name": "办公与生产力",
+    "name_en": "Office & Productivity",
+    "subcategories": ["日程管理", "邮件处理", "会议纪要", "任务管理", "笔记", "知识管理", "PPT", "Excel", "Word", "PDF", "表单", "工作流自动化"]
+  },
+  {
+    "name": "商业、运营与项目管理",
+    "name_en": "Business & Project Management",
+    "subcategories": ["市场调研", "竞品分析", "商业计划", "战略分析", "流程优化", "项目管理", "产品管理", "供应链", "物流", "采购", "库存管理"]
+  },
+  {
+    "name": "金融与财会",
+    "name_en": "Finance & Accounting",
+    "subcategories": ["财务分析", "会计", "审计", "税务", "估值", "投资", "交易", "风控", "反洗钱", "保险", "理赔", "银行", "支付", "加密货币"]
+  },
+  {
+    "name": "市场营销与销售",
+    "name_en": "Marketing & Sales",
+    "subcategories": ["SEO", "SEM", "广告", "社媒营销", "邮件营销", "内容营销", "品牌", "销售话术", "线索挖掘", "CRM", "客户画像", "渠道管理"]
+  },
+  {
+    "name": "客户服务与支持",
+    "name_en": "Customer Service",
+    "subcategories": ["FAQ", "工单分类", "聊天机器人", "语音助手", "投诉处理", "退货", "升级处理", "知识库", "质检"]
+  },
+  {
+    "name": "人力资源与招聘",
+    "name_en": "HR & Recruitment",
+    "subcategories": ["招聘", "简历筛选", "面试", "入职", "培训", "绩效", "薪酬", "员工关系", "组织发展"]
+  },
+  {
+    "name": "法律、合规与安全",
+    "name_en": "Legal, Compliance & Security",
+    "subcategories": ["合同审查", "法律研究", "判例检索", "合规检查", "隐私", "GDPR", "安全审计", "威胁建模", "漏洞扫描", "事件响应"]
+  },
+  {
+    "name": "设计与创意",
+    "name_en": "Design & Creative",
+    "subcategories": ["UI/UX", "平面设计", "Logo", "品牌", "插画", "头脑风暴", "命名", "配色", "原型", "设计评审"]
+  },
+  {
+    "name": "教育与培训",
+    "name_en": "Education & Training",
+    "subcategories": ["K12", "高等教育", "语言学习", "考试辅导", "课程设计", "题库", "作业批改", "学习计划", "企业培训"]
+  },
+  {
+    "name": "医疗健康与生命科学",
+    "name_en": "Healthcare & Life Sciences",
+    "subcategories": ["诊断辅助", "病历摘要", "医学文献", "药物发现", "临床试验", "健康咨询", "心理支持", "健身", "营养", "分诊"]
+  },
+  {
+    "name": "媒体、娱乐与游戏",
+    "name_en": "Media & Entertainment",
+    "subcategories": ["视频", "音频", "音乐", "播客", "字幕", "剪辑", "游戏 NPC", "关卡设计", "剧情", "电竞", "动漫"]
+  },
+  {
+    "name": "电商与零售",
+    "name_en": "E-commerce & Retail",
+    "subcategories": ["产品上架", "评论分析", "客服", "推荐", "定价", "库存", "物流", "退货", "广告", "用户运营"]
+  },
+  {
+    "name": "翻译与本地化",
+    "name_en": "Translation & Localization",
+    "subcategories": ["翻译", "校对", "字幕", "本地化", "口译", "术语管理", "文化适配"]
+  },
+  {
+    "name": "生活、旅行与个人助理",
+    "name_en": "Lifestyle & Personal Assistant",
+    "subcategories": ["旅行规划", "酒店", "航班", "烹饪", "购物", "比价", "日程", "理财", "健康", "育儿", "宠物", "家居"]
+  },
+  {
+    "name": "自动化、Agent 与工具调用",
+    "name_en": "Automation & Agent Tools",
+    "subcategories": ["浏览器操作", "文件管理", "网页抓取", "API 调用", "RPA", "多步骤任务", "工具调用", "任务编排"]
+  },
+  {
+    "name": "行业垂直与公共部门",
+    "name_en": "Industry & Public Sector",
+    "subcategories": ["制造", "能源", "农业", "政府", "公共安全", "非营利", "房地产", "交通", "电信", "网络安全"]
+  },
+  {
+    "name": "其他",
+    "name_en": "Other",
+    "subcategories": []
+  }
+]

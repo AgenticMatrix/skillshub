@@ -4,10 +4,7 @@ title: 3D 与视频特效
 title_en: 3D & Video FX
 category: 设计与创意
 category_en: Design & Creative
-tags:
-  - 3D 模型
-  - 视频特效
-  - 头脑风暴
+subcategory: 插画
 description: >
   3D模型生成和基于模板的视频特效能力。仅支持：文生3D模型、图生3D模型、基于模板的图片视频特效（video-fx）。
   适用于用户需要 AI 创作 3D 模型或对图片应用模板特效（如拥抱、变身、万物归尘等动效模板）的场景。
