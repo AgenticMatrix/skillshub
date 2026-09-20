@@ -208,5 +208,14 @@ SVG 源文件示例（供「用 SVG 生成」方式参考）：
 | [getsentry/skills](https://github.com/getsentry/skills) | Sentry | Apache-2.0 | skill-scanner |
 | —（原创，行业标准框架） | skillshub | — | real-estate-analysis |
 
+### 第三轮新增（行业垂直：能源、制造、政府、农业 + 库存）调研来源
+
+| 仓库 | 作者 | License | 对应新增 skill |
+| --- | --- | --- | --- |
+| [ai-evos/agent-skills](https://github.com/ai-evos/agent-skills) | ai-evos | Apache-2.0 | energy-procurement、manufacturing-scheduling |
+| [mgifford/federal-contracting-skills](https://github.com/mgifford/federal-contracting-skills) | mgifford | MIT | government-contracting |
+| [human-avatar/skills-for-agriculture](https://github.com/human-avatar/skills-for-agriculture) | human-avatar | MIT | agriculture-farm-planning |
+| [mikeblythe/supply-chain-ops](https://github.com/mikeblythe/supply-chain-ops) | mikeblythe | MIT | inventory-demand-planning |
+
 > 收录时请保留原 skill 的版权/许可信息；来自 Apache/MIT 等宽松许可的可直接并入，专有许可的只参考思路、不复制原文。
 
