@@ -9,7 +9,7 @@ categories.json   # 必需：两级分类体系（一级分类 + 二级子标签
 skills/
   <skill-name>/
     SKILL.md        # 必需：skill 的定义与说明（含 YAML frontmatter）
-    avatar.svg      # 必需：skill 的头像（技能市场展示用）
+    avatar.png      # 必需：skill 的头像（位图，技能市场展示用）
     README.md       # 可选：额外说明
     scripts/        # 可选：脚本
     references/     # 可选：参考资料
@@ -105,14 +105,14 @@ allowed-tools: workbuddy_cloudstudio_deploy
 | 行业垂直与公共部门 | Industry & Public Sector | 制造、能源、农业、政府、公共安全、非营利、房地产、交通、电信、网络安全 |
 | 其他 | Other | （无预设子标签，用于归类不属于上述体系的 skill） |
 
-## avatar.svg 约定
+## avatar.png 约定
 
-每个 skill 需提供一个 `avatar.svg`，技能市场用它作为卡片头像。推荐规格：
+每个 skill 需提供一个 `avatar.png`（位图头像，加载比 SVG 更快），技能市场用它作为卡片头像。推荐规格：
 
-- 尺寸 `64 × 64`（`viewBox="0 0 64 64"`）
+- 尺寸 `64 × 64`（PNG，可选 @2x `128 × 128` 高清图）
 - 圆角彩色底 + 一个辨识度高的 emoji / 图标
 
-示例：
+示例（源 SVG，导出为 `avatar.png`）：
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
@@ -121,6 +121,8 @@ allowed-tools: workbuddy_cloudstudio_deploy
 </svg>
 ```
 
+> 头像用位图（`.png`）而非 SVG：SVG 逐次解析渲染在列表里加载偏慢，PNG 直接解码更快。
+
 ## 添加新 skill（必须提交的文件）
 
 > **先读 [CONTRIBUTING.md](./CONTRIBUTING.md)**：本仓库只收录**专业且完整**的 skill，禁止只放简要说明/占位。不满足标准的不会合入。
@@ -128,7 +130,7 @@ allowed-tools: workbuddy_cloudstudio_deploy
 每个 skill 至少提交 **两个文件**：
 
 1. `skills/<skill-name>/SKILL.md` —— 含 `name` / `title` / `title_en` / `category` / `category_en` / `subcategory` / `description` 七个必需字段，且**正文有完整可执行内容**。
-2. `skills/<skill-name>/avatar.svg` —— 头像。
+2. `skills/<skill-name>/avatar.png` —— 头像（64×64 位图）。
 
 其余（`README.md`、`scripts/`、`references/`）按需提交；涉及可执行操作时推荐提供 `scripts/`、`references/`。
 
@@ -148,15 +150,15 @@ allowed-tools: workbuddy_cloudstudio_deploy
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Emil Kowalski | MIT | 10 个前端/动画/设计技能（动画实现、Apple 设计、UI 库选型等） |
 | [obra/superpowers](https://github.com/obra/superpowers) | Jesse Vincent | MIT | 7 个软件工程工作流技能（头脑风暴、并行 Agent、验证等） |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Addy Osmani | MIT | 16 个生产级工程技能（API 设计、CI/CD、性能、安全等） |
+| [anthropics/skills](https://github.com/anthropics/skills) | Anthropic | Apache-2.0 | 12 个技能（视觉设计、算法艺术、MCP 构建、Web 测试等；docx/pdf/pptx/xlsx 为专有许可，未收录） |
 
 ### 调研 / 聚合来源
 
 | 仓库 | 说明 |
 | --- | --- |
-| [anthropics/skills](https://github.com/anthropics/skills) | Anthropic 官方技能（部分为专有许可，未直接收录其内容） |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Claude skills 精选列表 |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Claude skills 精选列表（1000+ 技能发现地图） |
 | [bg-szy/TOP-SKILLS](https://github.com/bg-szy/TOP-SKILLS) | 聚合 3900+ skills 的技能库 |
-| [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | 1400+ 可安装 skills |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 聚合 2141 个 skills（含 Risk/Source 元数据，质量参差） |
 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Claude Code 综合资源列表 |
 
 > 收录时请保留原 skill 的版权/许可信息；来自 Apache/MIT 等宽松许可的可直接并入，专有许可的只参考思路、不复制原文。

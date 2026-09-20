@@ -17,7 +17,7 @@
 ```
 skills/<skill-name>/
   SKILL.md        # 必需：完整内容（frontmatter + 可执行正文），不是只有元数据
-  avatar.svg      # 必需：头像（64×64，见 README「avatar.svg 约定」）
+  avatar.png      # 必需：头像（64×64 位图，见 README「avatar.png 约定」）
   scripts/        # 可选但推荐：涉及可执行操作时提供脚本
   references/     # 可选但推荐：参考资料、规则、模板等
   README.md       # 可选：补充说明
@@ -66,7 +66,7 @@ description: 部署静态站点到……     # 简要描述：准确的用途与
 ## 六、提交步骤
 
 1. 在 `skills/` 下新建 `skills/<skill-name>/` 目录。
-2. 按上述模板写好 `SKILL.md`（完整正文 + 7 个必需字段）与 `avatar.svg`，必要时补 `scripts/`、`references/`。
+2. 按上述模板写好 `SKILL.md`（完整正文 + 7 个必需字段）与 `avatar.png`，必要时补 `scripts/`、`references/`。
 3. 本地自检：能否按正文实际跑通该 skill。
 4. 提交 PR / 推送，等待 review 合入。
 
