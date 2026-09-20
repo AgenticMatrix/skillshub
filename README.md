@@ -123,13 +123,41 @@ allowed-tools: workbuddy_cloudstudio_deploy
 
 ## 添加新 skill（必须提交的文件）
 
+> **先读 [CONTRIBUTING.md](./CONTRIBUTING.md)**：本仓库只收录**专业且完整**的 skill，禁止只放简要说明/占位。不满足标准的不会合入。
+
 每个 skill 至少提交 **两个文件**：
 
-1. `skills/<skill-name>/SKILL.md` —— 含 `name` / `title` / `title_en` / `category` / `category_en` / `subcategory` / `description` 七个必需字段。
+1. `skills/<skill-name>/SKILL.md` —— 含 `name` / `title` / `title_en` / `category` / `category_en` / `subcategory` / `description` 七个必需字段，且**正文有完整可执行内容**。
 2. `skills/<skill-name>/avatar.svg` —— 头像。
 
-其余（`README.md`、`scripts/`、`references/`）按需提交。
+其余（`README.md`、`scripts/`、`references/`）按需提交；涉及可执行操作时推荐提供 `scripts/`、`references/`。
 
 若新 skill 不属于现有分类，`category` 填 `其他`、`category_en` 填 `Other`，`subcategory` 可留空或填自定义词。
 
 提交并推送到远端仓库后，技能市场刷新即可看到新 skill。
+
+## 引用来源（References）
+
+本仓库的 skill 部分来自以下开源 skill 仓库（均已遵守其许可证，保留原文并在此注明出处）。
+
+### 直接收录的技能来源
+
+| 仓库 | 作者 | License | 收录内容 |
+| --- | --- | --- | --- |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Matt Pocock | MIT | 20 个工程/生产力技能（代码审查、TDD、调试、实现、规划等） |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | Emil Kowalski | MIT | 10 个前端/动画/设计技能（动画实现、Apple 设计、UI 库选型等） |
+| [obra/superpowers](https://github.com/obra/superpowers) | Jesse Vincent | MIT | 7 个软件工程工作流技能（头脑风暴、并行 Agent、验证等） |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Addy Osmani | MIT | 16 个生产级工程技能（API 设计、CI/CD、性能、安全等） |
+
+### 调研 / 聚合来源
+
+| 仓库 | 说明 |
+| --- | --- |
+| [anthropics/skills](https://github.com/anthropics/skills) | Anthropic 官方技能（部分为专有许可，未直接收录其内容） |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Claude skills 精选列表 |
+| [bg-szy/TOP-SKILLS](https://github.com/bg-szy/TOP-SKILLS) | 聚合 3900+ skills 的技能库 |
+| [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | 1400+ 可安装 skills |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Claude Code 综合资源列表 |
+
+> 收录时请保留原 skill 的版权/许可信息；来自 Apache/MIT 等宽松许可的可直接并入，专有许可的只参考思路、不复制原文。
+
