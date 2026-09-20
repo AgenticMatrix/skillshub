@@ -166,5 +166,32 @@ SVG 源文件示例（供「用 SVG 生成」方式参考）：
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 聚合 2141 个 skills（含 Risk/Source 元数据，质量参差） |
 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Claude Code 综合资源列表 |
 
+### 本轮新增（数据/AI、金融、法律、HR、营销、翻译、客服、教育、媒体、生活）调研来源
+
+以下仓库为本轮新增的 12 个 skill 提供方法论与最佳实践参考（均按宽松许可参考思路、以原创内容成文，未复制原文；专有/无许可仓库仅参考、不收录文本）。
+
+| 仓库 | 作者 | License | 对应新增 skill |
+| --- | --- | --- | --- |
+| [berriosb/data-analytics-agents](https://github.com/berriosb/data-analytics-agents) | berriosb | MIT | sql-analytics、data-cleaning |
+| [Agentic-Assets/Agent-Skills](https://github.com/Agentic-Assets/Agent-Skills) | Agentic-Assets | MIT | data-cleaning |
+| [YANZHANLIN/literature-review-skill](https://github.com/YANZHANLIN/literature-review-skill) | YANZHANLIN | MIT | literature-review |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | davila7 | MIT | literature-review |
+| [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | Anthropic | MIT | financial-statement-analysis |
+| [evolsb/claude-legal-skill](https://github.com/evolsb/claude-legal-skill) | evolsb | MIT | contract-review |
+| [zh-xx/legal-assistant-skills](https://github.com/zh-xx/legal-assistant-skills) | zh-xx | Apache-2.0 | contract-review |
+| [promptmechanic/ai-toolbox](https://github.com/promptmechanic/ai-toolbox) | promptmechanic | MIT | resume-screening |
+| [addsumtech/job-hunt](https://github.com/addsumtech/job-hunt) | addsumtech | MIT | resume-screening |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Corey Haines | MIT | seo-content-writing |
+| [felvieira/claude-skills-fv](https://github.com/felvieira/claude-skills-fv) | felvieira | Apache-2.0 | software-localization |
+| [glebis/claude-skills](https://github.com/glebis/claude-skills) | glebis | MIT | software-localization |
+| [eddiebelaval/squire](https://github.com/eddiebelaval/squire) | eddiebelaval | MIT | faq-knowledge-base |
+| [revfactory/harness-100](https://github.com/revfactory/harness-100) | revfactory | Apache-2.0 | faq-knowledge-base |
+| [travisjneuman/.claude](https://github.com/travisjneuman/.claude) | travisjneuman | MIT | course-design |
+| [full-stack-skills/teaching-skills](https://github.com/full-stack-skills/teaching-skills) | full-stack-skills | Apache-2.0 | course-design |
+| [chenyuxiaojin/video-agent-skills](https://github.com/chenyuxiaojin/video-agent-skills) | chenyuxiaojin | MIT | video-scriptwriting |
+| [nicepkg/ai-workflow](https://github.com/nicepkg/ai-workflow) | nicepkg | MIT | video-scriptwriting |
+| [skywain/trip-planner-skill](https://github.com/skywain/trip-planner-skill) | skywain | MIT | travel-planning |
+| [ailabs-393/ai-labs-claude-skills](https://github.com/ailabs-393/ai-labs-claude-skills) | ailabs-393 | MIT | travel-planning |
+
 > 收录时请保留原 skill 的版权/许可信息；来自 Apache/MIT 等宽松许可的可直接并入，专有许可的只参考思路、不复制原文。
 
