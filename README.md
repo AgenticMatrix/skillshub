@@ -109,10 +109,17 @@ allowed-tools: workbuddy_cloudstudio_deploy
 
 每个 skill 需提供一个 `avatar.png`（位图头像，加载比 SVG 更快），技能市场用它作为卡片头像。推荐规格：
 
-- 尺寸 `64 × 64`（PNG，可选 @2x `128 × 128` 高清图）
+- 尺寸 `64 × 64`（PNG；可选 @2x `128 × 128` 高清图）
 - 圆角彩色底 + 一个辨识度高的 emoji / 图标
 
-示例（源 SVG，导出为 `avatar.png`）：
+### 头像如何提供（二选一）
+
+1. **用 SVG 生成**：先按下面示例画一个 SVG，再把它栅格化导出为 `64 × 64` 的 PNG（可用 Chrome headless、ImageMagick、Figma / Sketch / 任意设计工具导出）。
+2. **直接上传**：直接放一张 `64 × 64` 的 PNG（任何图像工具导出的位图即可），无需经过 SVG。
+
+> 为什么用位图（`.png`）而非 SVG：SVG 每次列表渲染都要解析，加载偏慢；PNG 直接解码更快。
+
+SVG 源文件示例（供「用 SVG 生成」方式参考）：
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
@@ -120,8 +127,6 @@ allowed-tools: workbuddy_cloudstudio_deploy
   <text x="32" y="33" font-size="30" text-anchor="middle" dominant-baseline="central">🚀</text>
 </svg>
 ```
-
-> 头像用位图（`.png`）而非 SVG：SVG 逐次解析渲染在列表里加载偏慢，PNG 直接解码更快。
 
 ## 添加新 skill（必须提交的文件）
 
