@@ -198,11 +198,9 @@ SVG 源文件示例（供「用 SVG 生成」方式参考）：
 | 仓库 | 作者 | License | 对应新增 skill |
 | --- | --- | --- | --- |
 | [Aperivue/medsci-skills](https://github.com/Aperivue/medsci-skills) | Aperivue | MIT | medical-literature-search |
-| [elisaterumi-ai/clinical-agent-skills](https://github.com/elisaterumi-ai/clinical-agent-skills) | elisaterumi-ai | Apache-2.0 | clinical-note-summarization |
 | [nexscope-ai/Amazon-Skills](https://github.com/nexscope-ai/Amazon-Skills) | nexscope-ai | MIT | ecommerce-listing-optimization、ecommerce-review-analysis |
 | [buluslan/amazon-listing-doctor](https://github.com/buluslan/amazon-listing-doctor) | buluslan | MIT | ecommerce-listing-optimization |
 | [berriosb/data-analytics-agents](https://github.com/berriosb/data-analytics-agents) | berriosb | MIT | statistical-testing、time-series-analysis |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Corey Haines | MIT | copywriting |
 | [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | mohitagw15856 | MIT | editing-and-proofreading、meeting-notes |
 | [assimovt/productskills](https://github.com/assimovt/productskills) | assimovt | MIT | prd-writing、competitive-analysis |
 | [getsentry/skills](https://github.com/getsentry/skills) | Sentry | Apache-2.0 | skill-scanner |
