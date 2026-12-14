@@ -156,6 +156,7 @@ SVG 源文件示例（供「用 SVG 生成」方式参考）：
 | [obra/superpowers](https://github.com/obra/superpowers) | Jesse Vincent | MIT | 7 个软件工程工作流技能（头脑风暴、并行 Agent、验证等） |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Addy Osmani | MIT | 16 个生产级工程技能（API 设计、CI/CD、性能、安全等） |
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic | Apache-2.0 | 12 个技能（视觉设计、算法艺术、MCP 构建、Web 测试等；docx/pdf/pptx/xlsx 为专有许可，未收录） |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Vercel | Apache-2.0 | 1 个浏览器自动化 CLI 技能（agent-browser） |
 
 ### 调研 / 聚合来源
 
@@ -216,4 +217,22 @@ SVG 源文件示例（供「用 SVG 生成」方式参考）：
 | [mikeblythe/supply-chain-ops](https://github.com/mikeblythe/supply-chain-ops) | mikeblythe | MIT | inventory-demand-planning |
 
 > 收录时请保留原 skill 的版权/许可信息；来自 Apache/MIT 等宽松许可的可直接并入，专有许可的只参考思路、不复制原文。
+
+### 本轮新增（十大爆款 Skill）
+
+按社区「十大爆款 Skill」盘点收录的 10 个热门技能。其中 `frontend-design`（Anthropic 官方「去 AI 味」前端技能）此前已收录，本次补齐其余 9 个：
+
+| skill | 来源 | License | 分类 |
+| --- | --- | --- | --- |
+| [grill-me](./skills/grill-me) | mattpocock/skills（`grilling`） | MIT | 软件研发与 IT / 架构设计 |
+| [grill-with-docs](./skills/grill-with-docs) | mattpocock/skills（`grilling`+`domain-modeling`） | MIT | 软件研发与 IT / 架构设计 |
+| [improve-codebase-architecture](./skills/improve-codebase-architecture) | mattpocock/skills | MIT | 软件研发与 IT / 重构 |
+| [tdd](./skills/tdd) | mattpocock/skills | MIT | 软件研发与 IT / 测试 |
+| [setup-matt-pocock-skills](./skills/setup-matt-pocock-skills) | mattpocock/skills | MIT | 软件研发与 IT / DevOps |
+| [triage](./skills/triage) | mattpocock/skills | MIT | 软件研发与 IT / DevOps |
+| [handoff](./skills/handoff) | mattpocock/skills | MIT | 自动化、Agent 与工具调用 / 任务编排 |
+| [agent-browser](./skills/agent-browser) | vercel-labs/agent-browser | Apache-2.0 | 自动化、Agent 与工具调用 / 浏览器操作 |
+| [find-skills](./skills/find-skills) | skills.sh 生态（skillshub 原创撰写） | Original | 自动化、Agent 与工具调用 / 工具调用 |
+
+> 上游 `mattpocock/skills` 的多个技能相互引用（`grilling`、`domain-modeling`、`codebase-design`）。为适配本仓库「每个 skill 可独立分发」的模型，这些依赖已作为各技能内的 `references/` 参考文件内联，保证单独安装后仍完整可用；`agent-browser` 的 CLI core 指南也随附为 `references/core.md`。`find-skills` 上游无 LICENSE，仅参考其思路、自行撰写，未复制原文。
 
